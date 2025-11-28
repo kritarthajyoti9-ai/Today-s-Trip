@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todays Trip — Explore the World</title>
+  <link rel="icon" href="logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <img src="logo.svg" alt="Todays Trip logo" />
+      </div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Packages</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="kicker">Adventure starts today</span>
+        <h1 class="h1">Todays Trip — Travel with joy</h1>
+        <p class="lead">Curated trips, honest prices, local experiences. Find handpicked packages and create memories.</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="packages.html">Browse Packages</a>
+          <a class="btn btn-ghost" href="contact.html">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="title">
+        <h2>Popular Destinations</h2>
+        <p style="color:var(--muted)">Some favourites picked just for you</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+          <div class="body"><h3>Maldives</h3><p>Island escapes, turquoise water, stay in overwater bungalows and relax.</p></div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522098543979-ffc7f79d3e46?auto=format&fit=crop&w=1200&q=80">
+          <div class="body"><h3>Paris</h3><p>Romance, art, and unforgettable cuisine — the classic European citybreak.</p></div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1200&q=80">
+          <div class="body"><h3>Dubai</h3><p>Futuristic skylines, desert safaris, and high-end experiences.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Todays Trip</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

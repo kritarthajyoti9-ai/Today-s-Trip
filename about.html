@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Todays Trip</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand"><img src="logo.svg" /></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="packages.html">Packages</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="title"><h2>About Todays Trip</h2><p style="color:var(--muted)">We design experiences — not just itineraries.</p></div>
+      <div class="container" style="display:flex;gap:22px;flex-wrap:wrap">
+        <div style="flex:1;min-width:280px">
+          <p>Founded by passionate travellers, Todays Trip creates personalised travel packages focusing on sustainability, local culture and comfort.</p>
+          <ul style="color:var(--muted)">
+            <li>Custom itineraries</li><li>Local guides</li><li>Transparent pricing</li><li>24/7 support</li>
+          </ul>
+        </div>
+        <div style="flex:1;min-width:280px">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" style="width:100%;border-radius:12px">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year2"></span> Todays Trip</footer>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

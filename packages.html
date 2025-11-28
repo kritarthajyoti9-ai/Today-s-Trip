@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Packages — Todays Trip</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header"><div class="container"><div class="brand"><img src="logo.svg"></div><nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+  <main>
+    <section class="section">
+      <div class="title"><h2>Featured Packages</h2><p style="color:var(--muted)">Handpicked for different budgets and tastes</p></div>
+      <div class="cards">
+        <div class="card"><img src="https://images.unsplash.com/photo-1505765056433-9d4b6b9d8fb5?auto=format&fit=crop&w=1200&q=80"><div class="body"><h3>Beach Bliss — 5 nights</h3><p>Relax on pristine shores with transfers and sunset cruise.</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80"><div class="body"><h3>City Explorer — 4 nights</h3><p>Museums, food tours and guided walk.</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"><div class="body"><h3>Adventure Quest — 6 nights</h3><p>Hiking, rafting and homestays.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">© <span id="year3"></span> Todays Trip</footer>
+<script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
